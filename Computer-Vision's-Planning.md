@@ -20,13 +20,16 @@ Giai đoạn 1 (Tháng 9/2025 – Tháng 10/2025):
 - Tìm hiểu các kiến thức cần thiết 
 - Nghiên cứu yêu cầu của khách hàng
 - Cài đặt môi trường phát triển 
+
 Giai đoạn 2 (Tháng 11/2025 – Tháng 12/2025): 
 - Thu thập dữ liệu 
 - Xây dựng mô hình nhận diện màu sắc, huấn luyện và đánh giá kết quả.
+
 Giai đoạn 3 (Tháng 1/2025 – Tháng 3/2025): 
 - Thu thập dữ liệu 
 - Xây dựng mô hình nhận diện kiểu dáng, huấn luyện và đánh giá kết quả.
 - Xây dựng mô hình nhận diện hoạ tiết, huấn luyện và đánh giá kết quả.
+
 Giai đoạn 4 (Tháng 4/2025 – Tháng 5/2025): 
 - Deploy mô hình 
 - Kết nối với ứng dụng chính 
