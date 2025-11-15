@@ -36,3 +36,11 @@ Giai đoạn 4 (Tháng 4/2025 – Tháng 5/2025):
 - Kiểm thử thực tế và đánh giá 
 - Báo cáo tổng kết
 ### CHI PHÍ DỰ KIẾN
+Bao gồm cả chi phí host toàn bộ hệ thống: 1.330.000 đồng/năm - sử dụng VPS VN Pro 4 với các thông số dịch vụ như sau: 
+* Intel Xeon E5-2696 V4
+*  2 vCore
+*  4Ram DDR4 ECC
+*  30GB SSD Enterprise
+*  200 Mbps Port Speed
+*  Firewall Port 10 Gbps
+*  IPv4/IPv6 Privaty
