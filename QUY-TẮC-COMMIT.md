@@ -9,3 +9,5 @@
   + Nếu chỉnh sửa cấu trúc, logic code: **refactor: [phần chỉnh sửa]**
   + Nếu thêm các trường, mã nguồn hỗ trợ kiểm thử: **test: [tên phần test được thêm vào]**
 - Khi code trong feature được giao, tạo pull request tới branch release (hoặc tên tương tự do Ngọc Nhơn thông báo sau). 
+
+Khi code, mọi người nhớ comment theo khối để dễ dàng kiểm tra nhé :Đ
