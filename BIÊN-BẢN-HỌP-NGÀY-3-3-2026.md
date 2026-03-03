@@ -14,3 +14,4 @@ Lưu ý:
 - Cân nhắc Sentry
 - Cân nhắc người mẫu AI
 - Test trên màn hình mẹ nn
+- Kiểm tra báo cáo, xem chữ "mô hình AI" thành "mô hình xử lý ảnh"
