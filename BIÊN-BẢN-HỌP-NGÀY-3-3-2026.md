@@ -1,5 +1,5 @@
 Levy: Hoàn thành Figma cơ bản
-Công việc sắp tới của toi: Tìm hiểu Dashboard cần những thông số, biểu đồ gì, code frontend và hỗ trợ figma khi mng có nhu cầu. Thêm alert tối đa 4 hình khi bắn wifi, figma mobile, thêm cột cây bút ở cái bảng trong figma
+Công việc sắp tới của toi: Tìm hiểu Dashboard cần những thông số, biểu đồ gì, code frontend và hỗ trợ figma khi mng có nhu cầu. Thêm alert tối đa 4 hình khi bắn wifi, figma mobile, thêm cột cây bút ở cái bảng trong figma vs nút xoá.
 Ngọc Nhơn: Hoàn thàn quy tắc commit, API document, chức năng đăng nhập (có phiên, session,... -> ghi vào báo cáo), train màu và đầm, váyw, hoàn thành tạo database
 Công việc sắp tới của toi: Cân nhắc về thời gian của mỗi session đăng nhập, làm auto cho mã sản phẩm, điền các trường thông tin, hỏi mẹ Ngọc Nhơn về các trường thông tin của danh sách sản phẩm duyệt. Khởi động mobile
 Mỹ Quyên: Hoàn thành task
